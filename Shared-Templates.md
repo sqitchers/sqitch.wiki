@@ -2,8 +2,6 @@
 
 This page contains a collection of templates shared by members of the community.
 
-Please see [sqitch-add](https://github.com/theory/sqitch/blob/master/lib/sqitch-add.pod) for details on using a template, or [archive.org copy of theory's blog post about fancy templates](https://web.archive.org/web/20150320225042/http://theory.so/sqitch/2013/09/06/sqitch-templating/) for a walkthrough on writing new templates.
-
 # Installation
 
 1. Click the gist link for the template you want to use
@@ -12,6 +10,14 @@ Please see [sqitch-add](https://github.com/theory/sqitch/blob/master/lib/sqitch-
 4. Extract the files
 5. Copy the files into the proper subdirectory of your templates folder
 6. Rename them to remove the database engine and deploy/revert/verify prefixes
+
+# Usage
+
+Please see [sqitch-add](https://github.com/theory/sqitch/blob/master/lib/sqitch-add.pod) for details on using a template, or [archive.org copy of theory's blog post about fancy templates](https://web.archive.org/web/20150320225042/http://theory.so/sqitch/2013/09/06/sqitch-templating/) for a walkthrough on writing new templates.
+
+Note, passing lots of `-s param=value` arguments can get tiresome when specifying a bunch of columns to a new table or such.  Here is a bash trick that might make it a bit easier for you:
+
+`sqitch add my_table --template create_table -m "Aren't I cool" $(echo "--set column='"{foo,bar,baz}"'" "--set type='"{INT,BOOL,TEXT}"'")`
 
 # Contribute!
 
