@@ -13,6 +13,26 @@ Please see [sqitch-add](https://github.com/theory/sqitch/blob/master/lib/sqitch-
 5. Copy the files into the proper subdirectory of your templates folder
 6. Rename them to remove the database engine and deploy/revert/verify prefixes
 
+# Contribute!
+
+## Add new templates
+
+1. [Create a gist](https://gist.github.com/) containing your template definitions
+2. Add separate files for the deploy/revert/verify commands.
+3. Name the files with the following pattern: `<engine>_<deploy/revert/verify>_<template_name>.tmpl`
+4. Save the gist as a public gist
+5. Copy the URL of the gist
+6. Add a new entry in this page
+
+## Update existing templates
+
+1. Click the gist link for a template
+2. Click the Fork button to make your own copy of the gist
+3. Click the Edit button to edit your copy
+4. Make your changes
+5. Click `Update public gist`
+6. Edit this wiki page and create a new sub-item under the existing template name with a description of your change
+
 # Templates
 
 ## pg
