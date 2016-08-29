@@ -17,7 +17,7 @@ Please see [sqitch-add](https://github.com/theory/sqitch/blob/master/lib/sqitch-
 
 Note, passing lots of `-s param=value` arguments can get tiresome when specifying a bunch of columns to a new table or such.  Here is a bash trick that might make it a bit easier for you:
 
-`sqitch add my_table --template create_table -m "Aren't I cool" $(echo "--set column='"{foo,bar,baz}"'" "--set type='"{INT,BOOL,TEXT}"'")`
+`sqitch add my_table --template create_table -m "Aren't I cool" $(echo "--set column="{foo,bar,baz} "--set type="{INT,BOOL,TEXT})`
 
 # Contribute!
 
