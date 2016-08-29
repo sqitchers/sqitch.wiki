@@ -1,0 +1,26 @@
+# About
+
+This page contains a collection of templates shared by members of the community.
+
+Please see [sqitch-add](https://github.com/theory/sqitch/blob/master/lib/sqitch-add.pod) for details on using a template, or [archive.org copy of theory's blog post about fancy templates](https://web.archive.org/web/20150320225042/http://theory.so/sqitch/2013/09/06/sqitch-templating/) for a walkthrough on writing new templates.
+
+# Installation
+
+1. Click the gist link for the template you want to use
+2. Review the template parameters available for use with the `sqitch add -s <param>=<value>` command (note parameters can be specified more than once which will make them a list)
+3. Download the template files as a zip
+4. Extract the files
+5. Copy the files into the proper subdirectory of your templates folder
+6. Rename them to remove the database engine and deploy/revert/verify prefixes
+
+# Templates
+
+## pg
+
+* [create_table](https://gist.github.com/deinspanjer/183bdab9a19060804c2137f5ae5ad5c5)
+* [create_view](https://gist.github.com/deinspanjer/67a6d19d8fe9a1f903ea6587af6f8ae0)
+* [create_type](https://gist.github.com/deinspanjer/7f722226d4bf7cdf9944a5b958a6dd98)
+* [create_enum](https://gist.github.com/deinspanjer/06f014142b1aa5d0135ea9c90d05e984)
+* [create_schema](https://gist.github.com/deinspanjer/385a804f7228e692bb3134e5ca69cabd)
+* [create_function](https://gist.github.com/deinspanjer/c2bd3e7cc8a32e2d9b94b4cf53ef1f4f)
+
