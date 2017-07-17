@@ -1,3 +1,5 @@
+Follow these steps to make a new release of Sqitch.
+
 1.  Run `git clean -dfx` to remove all generated files. This is to prevent `dzil msg-scan` from scanning more than it needs to scan.
 2.  Run `dzil msg-scan` and `dzil msg-merge`. This will update the translation libraries. Run `prove -l` to make sure everything is fine, then add, commit, and push the changes.
 3.  Proof-read and edit Changes file.
